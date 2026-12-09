@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "generator": "topic:nethe-plugin",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "count": 2,
   "plugins": [
     {
